@@ -1,0 +1,3 @@
+#Spam404
+
+https://raw.githubusercontent.com/Dawsey21/Lists/master/adblock-list.txt
