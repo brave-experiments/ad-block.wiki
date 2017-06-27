@@ -82,7 +82,7 @@ A false positive is when a bloom filter fingerprint lookup for a substring says 
 
 The best way to optimizing is by doing these 2 things:
 
-1. Minimizing the size of the no fingerprint filters.
+1. Minimizing the number of the no fingerprint filters.
 2. Minimizing false positives.
 
 There are probably other optimizations that could be done on speeding up the manual checks which are needed.
