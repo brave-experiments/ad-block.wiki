@@ -13,8 +13,6 @@ Filters follow specific semantics and is not simply a regex which would be slow 
 
 The Brave ad block client parses these lists and helps you determine which URLs should or should not be blocked.
 
-<iframe width="900" height="800" frameborder="0" scrolling="no" src="//plot.ly/~bbondy/2.embed"></iframe>
-
 ## DAT files
 
 Brave optimizes these ad block filters and lists into DAT files.
