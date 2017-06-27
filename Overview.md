@@ -33,11 +33,11 @@ This is not to be confused with browser fingerprinting, which is a completely di
 
 Fingerprints are created by taking the first substring of a filter which is not a bad fingerprint.
 
-Since filter syntax can contain speical characters that would not be in the URL substring lookups, fingerprints cannot be created for substrings that contain those special characters.
+Since filter syntax can contain special characters that would not be in the URL substring lookups, fingerprints cannot be created for substrings that contain those special characters.
 
 Sometimes fingerprints cannot be created because:
 - The filter is too short in length.
-- THe fingerprint is already blacklisted.
+- The fingerprint is already blacklisted.
 - It doesn't have a long enough length without special characters in between.
 
 When a "no fingerprint" filter is discovered, there is no fingerprint added to the bloom filter.
@@ -47,8 +47,8 @@ These no fingerprint checks are expensive and can slow things down because they 
 
 ## No fingerprint filters
 
-We sometimes blacklist a fingerprint because a substring would occur for exery URL substring lookup.
-We call blacklisted fingerprintgs "bad fingerprints".
+We sometimes blacklist a fingerprint because a substring would occur for every URL substring lookup.
+We call blacklisted fingerprints "bad fingerprints".
 
 `https:` is a bad fingerprint because it would appear in every URL lookup.
 
