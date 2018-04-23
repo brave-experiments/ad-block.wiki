@@ -54,8 +54,7 @@ We call blacklisted fingerprints "bad fingerprints".
 
 ## How are URLs checked to be blocked?
 
-When checking to see if a URL should be blocked, instead of scanning N filters, where N is extremely large.
-We can instead split up the input URL to be checked into distinct substring of the same length as the fingerprint length.
+When checking to see if a URL should be blocked, instead of scanning N filters, where N is extremely large, we instead split up the input URL into a distinct substring of the same length as the fingerprint length.
 
 Any URL that should be blocked, must have a fixed length substring which exists in the bloom filter.
 
