@@ -20,8 +20,8 @@ index fce7a03..77e2a12 100644
      {},
      "https://github.com/brave/adblock-lists",
 ```
-8. Still in your local `brave/ad-block` repository, `npm run build && npm run data-files` to build the changes into the node library and rebuild the data files.
+8. Still in your local `brave/ad-block` repository, `npm run build && npm run data-files` to build the changes into the node library and rebuild the data files. This creates files in the `out/` subdirectory. The changes you made to `brave-unbreak.txt` are reflected in the `ABPFilterParserData.dat` file in this subdirectory.
 1. Close Brave
 1. Copy the local file you built (in `brave/ad-block/out/`) to your profile extension directory:
-` cp ad-block/out/ABPFilterParserData.dat ~/Library/Application\ Support/BraveSoftware/Brave-Browser/cffkpbalmllkdoenhmdmpbkajipdjfam/1.0.135/4/`
+` cp out/ABPFilterParserData.dat ~/Library/Application\ Support/BraveSoftware/Brave-Browser/cffkpbalmllkdoenhmdmpbkajipdjfam/1.0.135/4/`
 1. Launch Brave and test
