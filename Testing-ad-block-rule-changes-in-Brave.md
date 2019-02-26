@@ -24,5 +24,6 @@ index fce7a03..77e2a12 100644
 9. Build the changes into the node library with `npm run build`
 1. Rebuild the data files: `npm run data-files` (This uses node so don't forget the previous step to build!)
 1. Close Brave
-1. Copy the local file you built to your profile extension directory:
-` cp ~/Library/Application\ Support/BraveSoftware/Brave-Browser/cffkpbalmllkdoenhmdmpbkajipdjfam/1.0.135/4/ABPFilterParserData.dat`
+1. Copy the local file you built (in `ad-block/out/`) to your profile extension directory:
+` cp ad-block/out/ABPFilterParserData.dat ~/Library/Application\ Support/BraveSoftware/Brave-Browser/cffkpbalmllkdoenhmdmpbkajipdjfam/1.0.135/4/`
+1. Launch Brave and test
