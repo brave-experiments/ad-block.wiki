@@ -1,3 +1,9 @@
+## Testing ad block rule changes
+
+On 0.65.x and later, you can go to about:adblock where you can put manual ABP filters now. 1 per line. 
+
+## Alternate way
+
 1. Clone [`brave/ad-block`](https://github.com/brave/ad-block)
 1. Clone [`brave/adblock-lists`](https://github.com/brave/adblock-lists)
 1. In your local `brave/adblock-lists` repository, `git checkout -b YOUR_BRANCH_NAME` to make a branch
